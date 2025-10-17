@@ -1,0 +1,31 @@
+body{
+    display:inline;
+}
+.dp{
+    width:150px;
+}
+.card{
+    margin:15px auto 0 auto;
+    padding: 20px;
+    display: flex;
+    width:400px;
+    justify-content:space-around;
+    text-align:center;
+    background-image: url(./images/do.jpg);
+    background-color: #cccccc;
+    border-bottom:10px solid #f49cbb;
+}
+.content{
+    color:fuchsia;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+@keyframes myAnimation {
+  0%   {background-color: red;}
+  25%  {background-color: yellow;}
+  50%  {background-color: blue;}
+  100% {background-color: green;}
+}
+h2{
+    text-shadow: 2px 2px #dd2d4a;
+ }
